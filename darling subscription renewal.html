@@ -1,0 +1,639 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Darling's Love Renewal 2027 💙</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg, #d9efff, #eff8ff, #c4e4ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 20px 0;
+    color: #315b80;
+}
+
+.screen {
+    display: none;
+    width: 90%;
+    max-width: 500px;
+    background: rgba(255,255,255,0.94);
+    padding: 35px 25px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 35px #669bc455;
+    animation: appear 0.7s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.screen.active {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.teddy {
+    font-size: 95px;
+    display: inline-block;
+    animation: hug 2s infinite ease-in-out;
+}
+
+@keyframes hug {
+    0%,100% {
+        transform: scale(1) rotate(-5deg);
+    }
+    50% {
+        transform: scale(1.13) rotate(5deg);
+    }
+}
+
+h1 {
+    color: #397eb5;
+    margin: 15px 0;
+    font-size: 28px;
+}
+
+h2 {
+    color: #397eb5;
+    margin: 15px 0;
+}
+
+h3 {
+    margin: 15px 0;
+}
+
+p {
+    line-height: 1.7;
+    margin: 15px 0;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    margin: 10px 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+.primary {
+    background: linear-gradient(135deg, #4d9bd4, #2876b5);
+    color: white;
+    box-shadow: 0 5px 15px #4d9bd455;
+}
+
+.quit {
+    background: #dceeff;
+    color: #3976a5;
+}
+
+.features {
+    background: #edf7ff;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: left;
+    margin: 20px 0;
+    line-height: 2;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: float 6s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.warning {
+    color: #d66d8c;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.small {
+    font-size: 12px;
+    color: #789bb8;
+}
+
+.success-message {
+    color: #397eb5;
+    font-size: 18px;
+    font-weight: bold;
+    background: #edf7ff;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+
+/* LANDSCAPE CERTIFICATE */
+
+#certificate {
+    max-width: 950px;
+    width: 95%;
+}
+
+.certificate {
+    border: 6px double #65a5d5;
+    padding: 25px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #ffffff, #edf7ff);
+    outline: 2px solid #c1e1fa;
+    outline-offset: -12px;
+}
+
+.certificate .teddy {
+    font-size: 65px;
+}
+
+.certificate h1 {
+    font-size: 30px;
+}
+
+.certificate .big {
+    font-size: 34px;
+    color: #286fa8;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.certificate .features {
+    text-align: center;
+    line-height: 1.8;
+    margin: 15px auto;
+    max-width: 600px;
+}
+
+.certificate .signature {
+    color: #286fa8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+@media print {
+
+    @page {
+        size: A4 landscape;
+        margin: 8mm;
+    }
+
+    html, body {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        background: white;
+        padding: 0;
+        margin: 0;
+    }
+
+    body {
+        display: block;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .screen {
+        display: none !important;
+        animation: none;
+        box-shadow: none;
+    }
+
+    #certificate {
+        display: block !important;
+        width: 100%;
+        max-width: none;
+        padding: 0;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .certificate {
+        width: 100%;
+        height: 185mm;
+        border: 6px double #65a5d5;
+        border-radius: 12px;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        page-break-inside: avoid;
+        overflow: hidden;
+    }
+
+    .certificate .teddy {
+        font-size: 48px;
+    }
+
+    .certificate h1 {
+        font-size: 25px;
+        margin: 7px 0;
+    }
+
+    .certificate h2 {
+        font-size: 19px;
+        margin: 7px 0;
+    }
+
+    .certificate p {
+        font-size: 13px;
+        margin: 6px 0;
+    }
+
+    .certificate .big {
+        font-size: 29px;
+        margin: 7px 0;
+    }
+
+    .certificate .features {
+        font-size: 13px;
+        line-height: 1.6;
+        padding: 8px 20px;
+        margin: 8px auto;
+    }
+
+    .certificate .signature {
+        font-size: 21px;
+    }
+
+    #certificate button,
+    #certificate > p {
+        display: none !important;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- SCREEN 1: WELCOME -->
+
+<section class="screen active" id="welcome">
+
+    <div class="teddy">🧸💙</div>
+
+    <h1>WELCOME DARLING!</h1>
+
+    <p>Heyyyy Priyu! 🥰</p>
+
+    <p>
+        My favourite human, your unlimited subscription
+        of my love, hugs, care and unlimited nonsense
+        is ready for renewal!
+    </p>
+
+    <p>
+        Guess what? Your next subscription
+        is waiting for you!
+    </p>
+
+    <div style="font-size:28px">
+        🤗 💙 🧸
+    </div>
+
+    <button class="primary" onclick="goTo('renewal')">
+        LET'S GO DARLING →
+    </button>
+
+</section>
+
+
+<!-- SCREEN 2: RENEWAL OPTIONS -->
+
+<section class="screen" id="renewal">
+
+    <div class="teddy">🧸💙</div>
+
+    <h1>SUBSCRIPTION RENEWAL</h1>
+
+    <p>
+        Dear Darling ma, your love subscription
+        is ready to be renewed for 2027!
+    </p>
+
+    <div class="features">
+
+        💙 Unlimited love<br>
+        🤗 Unlimited hugs<br>
+        💗 Unlimited care<br>
+        😂 Unlimited teasing<br>
+        🥰 Lifetime attention<br>
+        ♾️ Never-ending togetherness
+
+    </div>
+
+    <h3>Choose Your Renewal Option</h3>
+
+    <button class="primary" onclick="renew()">
+        💙 AUTOPAY ON
+    </button>
+
+    <button class="quit" onclick="showWarning()">
+        QUIT
+    </button>
+
+    <p class="small">
+        Note: Payment accepted only in hugs and kisses! 😂
+    </p>
+
+</section>
+
+
+<!-- SCREEN 3: QUIT WARNING -->
+
+<section class="screen" id="warning">
+
+    <div class="teddy">🥺🧸</div>
+
+    <h1>EXCUSE ME DARLING?!</h1>
+
+    <p class="warning">
+        YOU ARE NOT ALLOWED TO DO THIS MOVE!
+    </p>
+
+    <p>
+        What do you mean QUIT?! 😭
+        Are you seriously trying to cancel
+        your unlimited love subscription?
+    </p>
+
+    <p>
+        Cancellation request rejected by
+        your Teddy Bear Department! 💙
+    </p>
+
+    <button class="primary" onclick="goTo('renewal')">
+        OKAY OKAY, I'LL STAY 💙
+    </button>
+
+    <button class="quit" onclick="tryAgain()">
+        TRY QUITTING AGAIN
+    </button>
+
+</section>
+
+
+<!-- SCREEN 4: RENEWAL SUCCESS -->
+
+<section class="screen" id="success">
+
+    <div class="teddy">🧸💙</div>
+
+    <h1>CONGRATULATIONS DARLING!</h1>
+
+    <h2>RENEWAL SUCCESSFUL! 🎉</h2>
+
+    <p>
+        Your subscription has officially
+        been renewed for 2027!
+    </p>
+
+    <div class="success-message">
+
+        Dear Priyu, my darling, 💙
+
+        <p>
+            Here's to another year of hugs,
+            kisses and beautiful memories!
+        </p>
+
+    </div>
+
+    <p>
+        Thank you for choosing me again.
+        Sending you unlimited hugs and love!
+    </p>
+
+    <div style="font-size:30px">
+        💙 🧸 🤗 💙
+    </div>
+
+    <button class="primary" onclick="goTo('certificate')">
+        GET YOUR CERTIFICATE 🎀
+    </button>
+
+</section>
+
+
+<!-- SCREEN 5: LANDSCAPE CERTIFICATE -->
+
+<section class="screen" id="certificate">
+
+    <div class="certificate">
+
+        <div class="teddy">🧸💙</div>
+
+        <h2>OFFICIAL CERTIFICATE</h2>
+
+        <h1>LOVE SUBSCRIPTION</h1>
+
+        <p>
+            This certificate is proudly presented to
+        </p>
+
+        <div class="big">
+            PRIYU
+        </div>
+
+        <h2>MY DARLING 💙</h2>
+
+        <p>
+            For successfully renewing her
+            unlimited love and care subscription
+            for the year
+        </p>
+
+        <h1>2027</h1>
+
+        <div class="features">
+
+            💙 Love – Unlimited
+            &nbsp; | &nbsp;
+            🤗 Hugs – Unlimited
+            &nbsp; | &nbsp;
+            🥰 Care – Forever<br>
+
+            😂 Teasing – No Limits
+            &nbsp; | &nbsp;
+            ♾️ Friendship – Lifetime
+
+        </div>
+
+        <h2>RENEWAL STATUS</h2>
+
+        <h1 style="color:#36a878;">
+            SUCCESSFUL ✓
+        </h1>
+
+        <p>
+            Congratulations, Darling!
+            You are officially stuck with me
+            for another year and forever after! 💙
+        </p>
+
+        <hr style="border:1px dashed #65a5d5;
+        width:80%; margin:12px auto;">
+
+        <p>
+            With unlimited love, hugs and care,
+        </p>
+
+        <div class="signature">
+            DIVYA 💙
+        </div>
+
+        <p class="small">
+            Authorized Love & Happiness Department<br>
+            Validity: Lifetime ♾️
+        </p>
+
+    </div>
+
+    <button class="primary" onclick="window.print()">
+        🖨️ SAVE CERTIFICATE
+    </button>
+
+    <p>
+        Forever your favourite person! 💙
+    </p>
+
+</section>
+
+
+<script>
+
+// NAVIGATION
+
+function goTo(screenId) {
+
+    document.querySelectorAll('.screen').forEach(screen => {
+        screen.classList.remove('active');
+    });
+
+    document.getElementById(screenId).classList.add('active');
+
+    window.scrollTo(0, 0);
+
+}
+
+
+// RENEWAL SUCCESS
+
+function renew() {
+
+    goTo('success');
+
+    celebrate();
+
+}
+
+
+// QUIT WARNING
+
+function showWarning() {
+
+    goTo('warning');
+
+}
+
+
+// TRY QUITTING AGAIN
+
+function tryAgain() {
+
+    alert("Sorry darling! 😂 This button is just summa! 💙 Now get back to your AUTOPAY option!");
+
+    goTo('renewal');
+
+}
+
+
+// FLOATING HEARTS
+
+function createHeart() {
+
+    const heart = document.createElement('div');
+
+    heart.className = 'heart';
+
+    heart.innerHTML = ['💙','🩵','💕','🧸','🤗'][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    heart.style.fontSize =
+        (20 + Math.random() * 20) + 'px';
+
+    heart.style.animationDuration =
+        (3 + Math.random() * 4) + 's';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+
+}
+
+
+// CELEBRATION EFFECT
+
+function celebrate() {
+
+    for (let i = 0; i < 50; i++) {
+
+        setTimeout(createHeart, i * 100);
+
+    }
+
+}
+
+
+// BACKGROUND HEARTS
+
+setInterval(createHeart, 1200);
+
+</script>
+
+</body>
+</html>
